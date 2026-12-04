@@ -1,0 +1,9 @@
+[submodule "clinic-roster"]
+	path = 1
+	url = https://github.com/Zsteok/clinic-roster.git
+[submodule "maintenance-work-orders"]
+	path = maintenance-work-orders
+	url = https://github.com/Zsteok/maintenance-work-orders.git
+[submodule "club-equipment-loans"]
+	path = club-equipment-loans
+	url = https://github.com/Zsteok/club-equipment-loans.git
