@@ -4,7 +4,7 @@ A portfolio hub for three independently versioned software engineering projects.
 
 | Project | Status |
 | --- | --- |
-| [Clinic Roster](https://github.com/Zsteok/clinic-roster) | Runnable offline clinic scheduling demo |
+| [Clinic Roster](https://github.com/Zsteok/clinic-roster) | Runnable offline hospital operations demo |
 | [Maintenance Work Orders](https://github.com/Zsteok/maintenance-work-orders) | Project brief |
 | [Club Equipment Loans](https://github.com/Zsteok/club-equipment-loans) | Project brief |
 
